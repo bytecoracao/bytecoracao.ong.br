@@ -12,6 +12,10 @@ Single-page static site for **Instituto ByteCoração** (bytecoracao.ong.br). On
 
 ## Nav
 
+Logo: `logo-horizontal-compact.png` com `md:hidden` e `logo-horizontal.png` com `hidden md:block`,
+ambos `h-7 w-auto`. O lockup completo tem 230px no `h-7` e estoura a nav abaixo de 768px - por isso
+a versão mobile sai sem "Instituto".
+
 Links: **O que fazemos | Voluntários | Seja voluntário**. Active anchor link: `text-[#7c4084] font-medium`. Inactive: `text-[#111111] hover:opacity-50 transition-opacity hidden md:block`. CTA button: `bg-[#7c4084]` hover `#5a2d60`.
 
 ## Footer
@@ -29,6 +33,33 @@ Setbox logo + address block only. No columns. `© 2026 Setbox Serviços Digitais
 ## Image Rules
 
 - All `<img>` must have `width`, `height`, and `loading="lazy"` - except nav/footer logos (above fold)
+
+## Assets
+
+Marca: coração de fita em gradiente roxo (`#7B2FD4`) para magenta (`#E8256F`), com mosaico de
+pixels se dissolvendo à esquerda. Logotipo em roxo escuro `#3B1259`. Todos os PNG têm fundo
+transparente, inclusive o vazado interno do coração.
+
+| Arquivo | Uso |
+|---|---|
+| `logo-horizontal.png` | lockup em linha única (símbolo + Instituto ByteCoração) - **nav, md+** |
+| `logo-horizontal-compact.png` | símbolo + ByteCoração, sem "Instituto" - **nav, mobile** |
+| `logo-horizontal-dark.png` / `-compact-dark.png` | idem, logotipo branco, para fundo escuro |
+| `logo-lockup.png` / `-dark.png` | símbolo + Instituto ByteCoração em duas linhas, texto à direita |
+| `logo-vertical.png` / `-dark.png` | lockup empilhado |
+| `logo-simbolo.png` | só o símbolo, colorido |
+| `logo-simbolo-branco.png` / `-roxo.png` | símbolo em uma cor só |
+| `logo-texto.png` / `-branco.png` | só o logotipo |
+| `og-image.png` | 1200x630, fundo `#f5eaf7` |
+| `favicon.ico` | 16/32/48 |
+| `favicon-{16,32,48,64,96,128,180,192,256,512}.png` | set completo; a nav referencia 16/32/192/512 |
+| `apple-touch-icon.png` | 180x180, fundo branco (iOS não aceita alpha) |
+| `icon-maskable-512.png` | PWA maskable, safe zone de 62% |
+| `setbox-lateral.png` | logo Setbox no rodapé |
+| `source/` | masters: JPEG de origem, PNG do frame completo, ícone 1024 |
+
+Fonte é raster. Para escala ilimitada, vetorizar o símbolo e redigitar o logotipo (grotesco
+geométrico, família Poppins/Montserrat).
 
 ## Colors
 
